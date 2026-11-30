@@ -5,6 +5,8 @@ A curated list of Angular resources, courses, and starter kits.
 ## Resources
 
 - [Angular Official Site](https://angular.dev/) — One framework. Mobile & desktop. _(framework)_
+- [TypeScript Documentation](https://www.typescriptlang.org/docs/) — Official handbook, language reference, and project configuration guidance for TypeScript. _(guide)_
+- [RxJS Guide](https://rxjs.dev/guide/overview) — Official guide to Observables, subscriptions, operators, and asynchronous event streams. _(guide)_
 - [Angular CLI](https://angular.dev/tools/cli) — A command line interface for Angular _(tool)_
 - [NX](https://nx.dev/) — Angular CLI power-ups for modern development _(tool)_
 - [Angular Material](https://material.angular.dev/) — Material Design components for Angular _(lib)_
